@@ -1,0 +1,20 @@
+# Compiled files  
+build/  
+*.exe  
+*.o  
+  
+# Backup files  
+*.bak  
+*.old  
+  
+# IDE files  
+.vscode/  
+*.swp  
+  
+# System files  
+Thumbs.db  
+Desktop.ini  
+  
+# Packages  
+*.zip  
+*.7z 
